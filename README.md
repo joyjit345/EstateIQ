@@ -7,9 +7,9 @@
 </p>
 
 <p align="center">
-&#x20; \<a href="[https://estate-iq-pi.vercel.app/](https://estate-iq-pi.vercel.app/)">Live Demo\</a> •
-&#x20; \<a href="[https://estateiq-backend-pwjl.onrender.com/docs](https://estateiq-backend-pwjl.onrender.com/docs)">API Documentation\</a> •
-&#x20; \<a href="[https://github.com/joyjit345/EstateIQ](https://github.com/joyjit345/EstateIQ)">GitHub Repository\</a>
+&#x20;  <a href="[https://estate-iq-pi.vercel.app/](https://estate-iq-pi.vercel.app/)">Live Demo</a> •
+&#x20;  <a href="[https://estateiq-backend-pwjl.onrender.com/docs](https://estateiq-backend-pwjl.onrender.com/docs)">API Documentation</a> •
+&#x20;  <a href="[https://github.com/joyjit345/EstateIQ](https://github.com/joyjit345/EstateIQ)">GitHub Repository</a>
 </p>
 
 ---
@@ -165,5 +165,5 @@ EstateIQ is deployed using the following services:
 ---
 
 <p align="center">
-&#x20; <strong>Built with ❤️ using Machine Learning, Python, FastAPI, React & TypeScript.\</strong>
+&#x20; <strong>Built with ❤️ using Machine Learning, Python, FastAPI, React & TypeScript.</strong>
 </p>
