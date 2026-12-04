@@ -1,16 +1,16 @@
 # 🏡 EstateIQ – Kolkata Real Estate Price Predictor
 
-\<p align="center">
-&#x20; \<strong>Machine Learning Powered Real Estate Price Prediction\</strong>
-&#x20; \<br />
+<p align="center">
+&#x20; <strong>Machine Learning Powered Real Estate Price Prediction\</strong>
+&#x20; <br />
 &#x20; Predict estimated property prices across Kolkata using Machine Learning.
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<a href="[https://estate-iq-pi.vercel.app/](https://estate-iq-pi.vercel.app/)">Live Demo\</a> •
 &#x20; \<a href="[https://estateiq-backend-pwjl.onrender.com/docs](https://estateiq-backend-pwjl.onrender.com/docs)">API Documentation\</a> •
 &#x20; \<a href="[https://github.com/joyjit345/EstateIQ](https://github.com/joyjit345/EstateIQ)">GitHub Repository\</a>
-\</p>
+</p>
 
 ---
 
@@ -164,6 +164,6 @@ EstateIQ is deployed using the following services:
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Built with ❤️ using Machine Learning, Python, FastAPI, React & TypeScript.\</strong>
-\</p>
+<p align="center">
+&#x20; <strong>Built with ❤️ using Machine Learning, Python, FastAPI, React & TypeScript.\</strong>
+</p>
