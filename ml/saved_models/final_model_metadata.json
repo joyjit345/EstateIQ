@@ -1,0 +1,55 @@
+{
+    "project": "Kolkata Real Estate Price Prediction",
+    "model_name": "Tuned Log-Transformed XGBoost",
+    "model_type": "XGBRegressor",
+    "target": "Price_INR",
+    "target_unit": "INR",
+    "training_records": 1391,
+    "features": [
+        "Location",
+        "Property_Type",
+        "Configuration",
+        "Total_Area",
+        "Baths",
+        "Balcony"
+    ],
+    "categorical_features": [
+        "Location",
+        "Property_Type",
+        "Configuration",
+        "Balcony"
+    ],
+    "numerical_features": [
+        "Total_Area",
+        "Baths"
+    ],
+    "hyperparameters": {
+        "n_estimators": 500,
+        "max_depth": 3,
+        "learning_rate": 0.03,
+        "subsample": 0.9,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 1,
+        "reg_lambda": 1,
+        "reg_alpha": 0
+    },
+    "target_transformation": "log1p",
+    "evaluation_metrics": {
+        "random_split": {
+            "MAE_INR": 2209967.38,
+            "RMSE_INR": 3999052.72,
+            "R2": 0.4767
+        },
+        "unseen_locality": {
+            "MAE_INR": 2052799.28,
+            "RMSE_INR": 3517308.04,
+            "R2": 0.3234
+        }
+    },
+    "baseline_unseen_locality": {
+        "MAE_INR": 2698989.93,
+        "RMSE_INR": 4376605.25,
+        "R2": -0.0476
+    },
+    "note": "Estimated listing-price prediction model. Predictions are not guaranteed property valuations."
+}
