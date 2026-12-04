@@ -155,6 +155,15 @@ EstateIQ is deployed using the following services:
 - Explore additional regression algorithms and ensemble techniques.
 - Improve model explainability using feature importance and SHAP.
 
+##  Screenshots📷
+
+<img width="1916" height="887" alt="image" src="https://github.com/user-attachments/assets/053a4c83-0b29-4650-ac2e-fa0587c34e75" />
+<img width="1912" height="896" alt="image" src="https://github.com/user-attachments/assets/bb1ac732-8d87-4103-9182-12aab532dc7f" />
+<img width="1917" height="913" alt="image" src="https://github.com/user-attachments/assets/e9883069-5ffb-4c49-bda6-78efb9ce283c" />
+
+
+
+
 ## 👨‍💻 Author
 
 **Joyjit Das**
